@@ -1,4 +1,6 @@
 # 🤖 StudyBuddy AI
+![Project Preview](chatboatpreview.png)
+
 
 StudyBuddy AI is an NLP-based chatbot built using Python, NLTK, Streamlit, and Scikit-learn.
 

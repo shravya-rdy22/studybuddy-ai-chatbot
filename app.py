@@ -224,6 +224,8 @@ def get_response(user_text):
 # ---------------------------------
 # USER INPUT
 # ---------------------------------
+if st.button("🗑 Clear Chat"):
+    st.session_state.messages = []
 
 user_input = st.chat_input("Ask me anything...")
 
